@@ -5,7 +5,6 @@ Engineering Manager focused on consumer growth — personalization, funnel optim
 ### What I do
 - Lead and mentor engineering teams across consumer-facing products
 - Own technical execution end to end — from architecture decisions to shipping features that move conversion and retention
-- Led platform migrations off legacy stacks onto Shopify and headless commerce (Next.js, Sanity)
 - Partner closely with product and design to balance delivery speed with build quality
 
 ### Background
